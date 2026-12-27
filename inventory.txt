@@ -1,0 +1,50 @@
+Semen|Semen Tiga Roda 50kg|Semen portland serbaguna untuk cor dan plesteran dinding|72000
+Semen|Semen Tiga Roda 40kg|Semen PCC kemasan 40kg cocok untuk pasangan bata|58500
+Semen|Semen Putih Tiga Roda 40kg|Semen putih halus untuk acian dan plamir dinding|118000
+Semen|Semen Gresik 40kg|Semen tahan retak cocok untuk pasangan bata ringan|61500
+Semen|Semen Gresik 50kg|Semen PCC kuat tekan tinggi untuk struktur bangunan|74000
+Semen|Semen Padang 40kg|Semen hidrolis standar SNI untuk konstruksi rumah|59000
+Semen|Semen Dynamix Serbaguna 40kg|Semen dengan formula micro filler agar hasil halus|57500
+Semen|Mortar Utama MU-200 40kg|Acian instan untuk permukaan plesteran dan beton|112000
+Semen|Mortar Utama MU-380 40kg|Perekat bata ringan siap pakai tinggal tambah air|115000
+Semen|SikaTop 107 Seal 25kg|Pelapis kedap air berbasis semen untuk kolam dan kamar mandi|325000
+Cat|Cat Dulux Pentalite 2.5L|Cat interior putih matte daya sebar luas dan mudah dibersihkan|185000
+Cat|Cat Dulux Weathershield 2.5L|Cat eksterior anti jamur dan tahan cuaca ekstrem|315000
+Cat|Cat Nippon Vinilex 5kg|Cat emulsi serbaguna interior dan eksterior tahan gosok|168000
+Cat|Cat Jotun Jotashield 5L|Cat eksterior tahan cuaca panas dan hujan ekstrem|420000
+Cat|Cat Avitex Interior 5kg|Cat tembok dalam terjangkau cepat kering dan minim percikan|118000
+Cat|No Drop Pelapis Anti Bocor 4kg|Cat anti bocor warna abu-abu kemasan galon 4kg|229000
+Cat|Aquaproof Putih 4kg|Pelapis anti bocor kemasan galon tahan hujan lebat|225000
+Cat|Kuas Cat Eterna 4 Inch|Kuas bulu halus untuk cat tembok dan cat kayu|25000
+Cat|Roll Cat Ace Oldfields 9 Inch|Roll cat tembok bulu lembut bebas rontok lengkap gagang|48000
+Cat|Thinner ND Impala 1L|Pengencer cat sintetis dan duco cepat kering|34000
+Keramik|Keramik Roman 40x40 Putih Polos|Keramik lantai permukaan glossy isi 6 keping per dus|88000
+Keramik|Keramik Roman 30x60 Dinding Putih|Keramik dinding dapur dan kamar mandi permukaan rata|138000
+Keramik|Keramik Roman 30x30 Kasar Teras|Keramik lantai bertekstur anti slip untuk luar ruangan|84000
+Keramik|Granit Tile Indogress 60x60 Marmer|Granit motif marmer abu-abu doff isi 4 keping per dus|265000
+Keramik|Granit Niro Granite 60x60|Granit matte tebal tahan beban berat untuk area komersial|278000
+Keramik|Keramik Mulia 40x40 Putih|Keramik lantai standar ekonomis isi 6 keping per dus|56000
+Keramik|Keramik Arwana 40x40 Marmer|Keramik motif urat marmer cokelat muda ekonomis|57000
+Keramik|Keramik Platinum 50x50 Cream|Keramik lantai krem glossy tahan noda dan mudah dipel|86000
+Keramik|Nat Keramik AM 53 Abu-abu 1kg|Pengisi celah keramik anti jamur warna abu-abu|19000
+Keramik|Tile Spacer 2mm Isi 100|Penjaga jarak nat keramik presisi bentuk silang|15000
+Sanitasi|Kloset Duduk Toto CW421J|Kloset duduk dual flush warna putih termasuk tangki|2350000
+Sanitasi|Kloset Jongkok Toto CE7|Kloset jongkok keramik porselen kuat warna putih|415000
+Sanitasi|Wastafel Toto LW240CJ|Wastafel gantung keramik desain minimalis ukuran sedang|625000
+Sanitasi|Jet Washer Toto THX20NB|Semprotan cebok toilet selang lentur panjang 1.2 meter|215000
+Sanitasi|Kran Air Onda CLS 1/2 Inch|Kran tembok bahan kuningan anti karat dan tahan lama|95000
+Sanitasi|Pipa PVC Rucika AW 1/2 Inch 4m|Pipa air bersih tekanan tinggi ukuran kecil 4 meter|34000
+Sanitasi|Pipa PVC Rucika AW 3 Inch 4m|Pipa saluran air bersih tekanan tinggi panjang 4 meter|148000
+Sanitasi|Knee PVC Rucika AW 1/2 Inch|Sambungan siku 90 derajat pipa air bersih 1/2 inch|5000
+Sanitasi|Lem Pipa Isarplas 45g|Lem pipa PVC tube kecil praktis untuk perbaikan cepat|12000
+Sanitasi|Toren Air Penguin 1000L|Tangki air polyethylene tiga lapis garansi 18 tahun|1890000
+Elektronik|Kabel NYM Supreme 2x1.5mm 50m|Kabel tembaga isolasi ganda dua inti untuk jalur lampu|415000
+Elektronik|Kabel NYM Supreme 3x2.5mm 50m|Kabel tembaga isolasi ganda untuk instalasi rumah|685000
+Elektronik|Lampu LED Philips 12W Putih|Lampu hemat energi fitting E27 cahaya putih terang|42000
+Elektronik|Downlight LED Philips 9W|Lampu plafon tanam bulat cahaya merata bebas silau|68000
+Elektronik|Saklar Tunggal Broco Galleo|Saklar tanam satu tombol warna putih desain minimalis|22000
+Elektronik|Stop Kontak Broco Galleo|Stop kontak tanam dengan pengaman arde dan pelindung anak|26000
+Elektronik|MCB Schneider 10A|MCB 1 fase pembatas arus aman untuk daya 2200VA|72000
+Elektronik|Pompa Air Shimizu PS-128 BIT|Pompa sumur dangkal otomatis daya dorong hingga 33 meter|1150000
+Elektronik|Exhaust Fan Panasonic 10 Inch|Kipas hisap plafon sirkulasi udara kamar mandi dan dapur|395000
+Elektronik|Isolasi Listrik 3M Scotch|Pita isolasi kabel tahan panas dan lembap warna hitam|18000
